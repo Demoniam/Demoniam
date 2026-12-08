@@ -1,0 +1,113 @@
+Audiocurso de Neuroanatomía. Guion quince. La corteza cerebral. Capítulo ocho, páginas cincuenta y ocho a sesenta. Incluye el examen del capítulo.
+
+Objetivos. Vas a entender los niveles de disfunción del sistema nervioso, a distinguir la afasia anterior de la posterior, a reconocer la negligencia del hemisferio no dominante, y a asociar cada área de Brodmann importante con el efecto de su lesión.
+
+Primera parte: los niveles de disfunción. El libro lo explica con una camiseta. Le pides a un paciente que se ponga una camiseta.
+
+Si tiene afectado el plexo braquial izquierdo, solo usa el brazo derecho, porque el izquierdo está paralizado. Es el nivel más simple: parálisis.
+
+Si la lesión está en el cerebelo, hace las cosas más lento, con dismetría o temblor.
+
+Si la lesión está en los ganglios basales, de pronto aparecen movimientos irrelevantes y no planeados.
+
+Si la lesión está en la corteza, y no es en el área motora primaria, donde habría parálisis, el nivel de disfunción es más alto: el paciente trata de meter la cabeza por la manga, o se pone la camiseta en una orientación absurda. Eso es una apraxia.
+
+Y en los trastornos psiquiátricos, el nivel de disfunción es todavía más alto: se altera toda la organización del pensamiento.
+
+Lo mismo pasa con el habla. Una lesión del nervio diez produce ronquera, por la laringe. Una lesión de los pares diez, doce o siete dificulta ciertos sonidos. El libro usa las letras KLM, como la aerolínea holandesa. "Kuh, kuh, kuh" prueba el paladar blando, que es del diez. "La, la, la" prueba la lengua, que es del doce. "Mi, mi, mi" prueba los labios, que son del siete. Repite: kuh, paladar, diez. La, lengua, doce. Mi, labios, siete.
+
+Una lesión del área del lenguaje de la corteza produce un déficit más alto: problemas en la organización del habla, como tardar en encontrar las palabras o meter palabras de más o inapropiadas.
+
+La sensibilidad también tiene niveles. Una lesión entre la periferia y la corteza sensitiva primaria produce anestesia simple. Una lesión del tracto óptico produce una hemianopsia homónima. Pero una lesión de las áreas dieciocho y diecinueve produce algo más alto: el paciente puede ver, pero no reconoce lo que está mirando.
+
+Segunda parte: la afasia. Cuando se afecta la función del lenguaje, se llama afasia. Puede ser receptiva, al leer o al escuchar, o motora, al escribir o al hablar.
+
+Para que haya afasia, la lesión tiene que estar en el hemisferio dominante. En los diestros es el izquierdo, y también en muchos zurdos, aunque no en todos.
+
+La lógica del libro: las subdivisiones del área del lenguaje son lógicas. Las lesiones de la parte anterior, cerca de la corteza motora, producen afasia expresiva. Las lesiones más posteriores, cerca de la corteza visual y auditiva, producen afasia receptiva. Una lesión cerca de la corteza visual produce incapacidad para leer, alexia. Una lesión de la corteza auditiva produce incapacidad para comprender el habla.
+
+¿Cómo habla cada uno? En las lesiones anteriores, el habla tiende a ser poco fluida: el paciente omite sonidos y conjunciones como "pero", "o" e "y". Habla como en telegrama. En las lesiones posteriores habla mucho, demasiado, pero intercala palabras sustitutas inapropiadas, circunloquios y neologismos: una ensalada de palabras. ¿Por qué el paciente con lesión posterior también habla mal? Porque para hablar bien hay que comprender lo que uno mismo está diciendo. Si se daña la zona cerca de la corteza auditiva, el paciente no entiende sus propias palabras.
+
+Truco: adelante, habla poco pero entiende. Atrás, habla mucho pero no entiende.
+
+Pregunta. Un paciente diestro habla con fluidez, pero dice palabras inventadas y no entiende lo que le dicen. ¿Qué afasia tiene y dónde está la lesión?
+...
+Piensa.
+...
+Afasia receptiva, posterior, en el hemisferio izquierdo: área de Wernicke.
+
+El hemisferio no dominante. Una lesión de la zona equivalente en el hemisferio no dominante no produce afasia. Produce inatención visual o auditiva hacia el lado izquierdo, o una falta general de conciencia del concepto de "izquierda". El paciente puede negar que tiene un déficit neurológico, aunque tenga una hemiplejia densa y un defecto del campo visual izquierdo. Imagina a alguien que solo se rasura la mitad derecha de la cara y jura que está completo.
+
+Tercera parte: las áreas de Brodmann. El libro usa la clasificación de Brodmann, que pone números a las áreas de la corteza. Prioridad máxima. Te las doy una por una, con un truco mío para cada una.
+
+Área cuatro: la motora primaria. Una lesión produce al principio una parálisis flácida, y después de algunos meses una recuperación parcial y un posible reflejo de Babinski. Truco: cuatro, como andar a cuatro patas, el movimiento.
+
+Área seis: la motora suplementaria. Si la lesión incluye el área seis, puede haber un aumento importante y espástico de los reflejos tendinosos.
+
+Área ocho: los campos oculares frontales. Una lesión produce dificultad en el movimiento voluntario de los ojos hacia el lado opuesto. Los ojos miran hacia la lesión. Truco: el ocho parece unos lentes, dos ojos uno encima del otro.
+
+La corteza frontal por delante de las áreas motoras, la prefrontal, participa en el comportamiento complejo. Una lesión cambia el juicio, el pensamiento abstracto, la previsión y la capacidad de discutir. El paciente se vuelve irresponsable con los asuntos diarios, habla de forma vulgar y tiene una conducta nebulosa.
+
+Áreas cuarenta y cuatro y cuarenta y cinco: el área del habla de Broca. El paciente tiene afasia motora, pero solo si es el hemisferio dominante. Sabe lo que quiere decir, pero habla lento y omite muchas preposiciones y nombres. Truco: Broca, boca rota. La boca no le sale, pero la cabeza entiende.
+
+Áreas tres, uno y dos: el área somestésica primaria, la de la sensibilidad. Una lesión produce un deterioro contralateral del tacto, la presión y la propiocepción. El dolor se deteriora si la lesión está en el área somestésica secundaria, que recibe la información del dolor. Truco: tres, uno, dos, ¡ya siento!
+
+Áreas cuarenta y uno y cuarenta y dos: el área auditiva. Una lesión de un solo lado tiene poco efecto sobre la audición, porque los tractos auditivos tienen representación bilateral. Los defectos auditivos importantes indican una lesión del ocho o de su entrada al tallo, porque la representación bilateral empieza después de ese punto. Truco: cuarenta y uno y cuarenta y dos, dos números, dos oídos.
+
+Área veintidós: el área de Wernicke. En el hemisferio dominante produce afasia auditiva. El paciente escucha, pero comete errores sin darse cuenta, porque no comprende sus propias palabras. Truco: Wernicke, "what?", ¿qué? No entiende.
+
+Área cuarenta: el giro supramarginal. Una lesión produce agnosia táctil y propioceptiva, es decir, no reconoce los objetos por el tacto, además de confusión entre derecha e izquierda, trastornos de la imagen corporal y ataxia, porque se cortan las conexiones con las regiones vecinas.
+
+Área treinta y nueve: el giro angular. En el hemisferio dominante produce alexia y agrafia: no puede leer ni escribir. Truco: el giro angular está en la esquina donde se juntan la vista y el oído; ahí se lee y se escribe.
+
+Áreas diecisiete, dieciocho y diecinueve: la corteza visual. Si se destruyen las tres, hay ceguera del campo visual del lado contrario. Si solo se lesionan la dieciocho y la diecinueve, no hay ceguera, pero el paciente no reconoce ni identifica los objetos: agnosia visual. Ve, pero no sabe qué ve.
+
+Y el área silenciosa. Aclaración: se refiere a la corteza temporal. Se cree que almacena información visual y auditiva y que participa en las alucinaciones y los sueños. Las crisis epilépticas que nacen ahí pueden asociarse a alucinaciones auditivas y al fenómeno de déjà vu, la impresión de vivir otra vez algo que ya pasó. Y del glosario: las crisis del uncus, también en el lóbulo temporal, se caracterizan por olores desagradables.
+
+Repaso rápido de los números. Cuatro, motora. Seis, suplementaria. Ocho, ojos. Cuarenta y cuatro y cuarenta y cinco, Broca. Tres, uno, dos, sensibilidad. Cuarenta y uno y cuarenta y dos, audición. Veintidós, Wernicke. Cuarenta, supramarginal. Treinta y nueve, angular. Diecisiete, visión, y dieciocho y diecinueve, reconocer lo que se ve.
+
+Examen del capítulo ocho. Siete preguntas.
+
+Uno. Un paciente habla lento, en telegrama, sin conjunciones, pero entiende todo. ¿Qué área?
+...
+Piensa.
+...
+Cuarenta y cuatro y cuarenta y cinco, Broca, en el hemisferio dominante.
+
+Dos. ¿Qué área produce alexia y agrafia?
+...
+Piensa.
+...
+La treinta y nueve, el giro angular.
+
+Tres. ¿Por qué una lesión unilateral del área auditiva casi no produce sordera?
+...
+Piensa.
+...
+Porque la audición tiene representación bilateral.
+
+Cuatro. Opción múltiple. Un paciente ve, pero no reconoce los objetos. A, área diecisiete. B, áreas dieciocho y diecinueve. C, área ocho.
+...
+Piensa.
+...
+B, áreas dieciocho y diecinueve: agnosia visual.
+
+Cinco. ¿Qué produce una lesión del área ocho izquierda?
+...
+Piensa.
+...
+No puede mirar voluntariamente a la derecha; los ojos se desvían a la izquierda.
+
+Seis. Un paciente con hemiplejia izquierda niega estar enfermo e ignora todo lo que está a su izquierda. ¿Qué hemisferio?
+...
+Piensa.
+...
+El no dominante, normalmente el derecho.
+
+Siete. ¿Qué par prueba la sílaba "la, la, la"?
+...
+Piensa.
+...
+El doce, la lengua.
+
+Resumen auditivo del guion quince. Ponerse una camiseta muestra los niveles: con el plexo, un brazo no sirve; con el cerebelo, lento y torpe; con los ganglios basales, movimientos de sobra; con la corteza, la cabeza por la manga. KLM: kuh es el paladar, diez; la es la lengua, doce; mi son los labios, siete. Afasia solo en el hemisferio dominante. Adelante, Broca, cuarenta y cuatro y cuarenta y cinco: habla poco, sin conjunciones, y entiende. Atrás, Wernicke, veintidós: habla mucho, ensalada de palabras, y no entiende. Cerca de lo visual, alexia. El no dominante produce negligencia izquierda y niega el déficit. Cuatro, motora, flácida y luego Babinski. Seis, espasticidad. Ocho, los ojos miran a la lesión. Prefrontal, el juicio. Tres, uno, dos, tacto y posición. Cuarenta y uno y cuarenta y dos, audición bilateral. Cuarenta, supramarginal: agnosia táctil y derecha e izquierda. Treinta y nueve, angular: leer y escribir. Diecisiete, ver; dieciocho y diecinueve, reconocer. El temporal, déjà vu y alucinaciones. Fin del guion quince.

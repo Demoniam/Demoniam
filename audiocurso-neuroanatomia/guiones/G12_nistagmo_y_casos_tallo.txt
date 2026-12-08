@@ -1,0 +1,197 @@
+Audiocurso de Neuroanatomía. Guion doce. Nistagmo, prueba calórica y los casos clínicos del tallo. Examen del capítulo cinco. Páginas cuarenta y dos a cuarenta y nueve.
+
+Objetivos. Vas a explicar las fases del nistagmo con el cuento del libro, vas a interpretar la prueba calórica fría según el nivel de conciencia, y vas a localizar las lesiones de los casos clínicos clásicos del tallo.
+
+Primera parte: tipos de nistagmo. El nistagmo es un movimiento involuntario y repetido de los ojos. La forma más común es el nistagmo horizontal rítmico: los ojos se mueven lento hacia un lado y luego vuelven rápido hacia el lado opuesto. Tener un poco de este nistagmo al mirar muy hacia los lados es normal, pero los grados marcados son anormales. El nistagmo vertical es siempre anormal: significa un trastorno del tallo cerebral. El nistagmo pendular, en el que los ojos se mueven a la misma velocidad en las dos direcciones, suele ser congénito o aparece después de largos periodos de ceguera.
+
+Segunda parte: el cuento. El libro dice que el circuito del nistagmo es tan complicado que es mejor explicarlo con un cuento. Es sabido que el tallo cerebral es tonto y lento, porque es la parte más primitiva del cerebro. La corteza cerebral, que es más nueva en la evolución, es lista y rápida.
+
+Un día, un hombre iba manejando su carro. De pronto, el que iba sentado a su derecha le echó un chorro de agua fría en el oído derecho. Esa es la prueba calórica fría. El tallo, tonto y lento, mueve los ojos perezosamente hacia la derecha, mientras murmura en voz bajita: "jeeey… ¿quién me echó agua fría en el oído?". Alarmada, la corteza, rápida e inteligente, regresa los ojos de golpe a su posición y grita: "¡Jey! ¡Vuelvan al frente y miren la carretera!".
+
+Esos son los dos componentes. La fase lenta es del tallo, hacia el lado del agua fría. La fase rápida es de la corteza, hacia el lado contrario.
+
+Pregunta. En la prueba calórica fría del oído izquierdo, ¿hacia dónde va la fase lenta?
+...
+Piensa.
+...
+Hacia la izquierda, hacia el oído irrigado. Y la fase rápida, hacia la derecha.
+
+Dato externo: en inglés hay una regla llamada COWS: cold opposite, warm same. Con agua fría, la fase rápida va al lado opuesto. Con agua tibia, al mismo lado. El libro solo habla del agua fría.
+
+Tercera parte: la conciencia. El libro dice que, cuando la conciencia disminuye, por ejemplo con el sueño, la corteza se deprime más fácilmente que el tallo. Por suerte, porque si el tallo se durmiera perderíamos funciones vitales como la respiración, que se controla en el tallo. Hace falta un cambio muy severo para deprimir el tallo.
+
+Ahora puedes predecir la respuesta.
+
+Paciente consciente: hay nistagmo, con la fase lenta hacia el lado del estímulo y la fase rápida hacia el lado contrario. No hay desviación neta de los ojos.
+
+Paciente letárgico: la corteza empieza a dormirse primero, así que la fase rápida se vuelve menos marcada. Todavía hay algo de nistagmo, pero además aparece una desviación de los ojos hacia el lado irrigado, porque falta el componente cortical.
+
+Paciente en coma: el tallo también está deprimido y no hay ningún movimiento.
+
+Y la aplicación clínica: el primer patrón, el nistagmo normal, aparece en pacientes que simulan un coma. Si un paciente supuestamente en coma tiene un nistagmo normal, su corteza está despierta.
+
+Pregunta. Un paciente "en coma" responde a la prueba calórica fría con un nistagmo completamente normal. ¿Qué piensas?
+...
+Piensa.
+...
+Que simula el coma. En el coma real no hay movimiento.
+
+Cuarta parte: la prueba calórica en la parálisis de los nervios del ojo. La prueba puede confirmar una parálisis del tercer o del sexto par en un paciente estuporoso. Ejemplo del libro: el uncus, una parte del lóbulo temporal que está muy cerca del tercer par, se puede herniar contra el tercer par y dañarlo después de una hemorragia subdural. El resultado es una pupila muy dilatada y fija, que no responde a la luz. La prueba calórica fría, al confirmar la debilidad del recto medial, que también es del tercer par, demuestra que la pupila dilatada se debe a una lesión del tercer par y no a otra causa, como que alguien le haya puesto gotas dilatadoras sin avisar.
+
+Quinta parte: los ojos de muñeca. Al girar bruscamente la cabeza del paciente hacia un lado, los ojos tienden a quedarse atrás, si el tallo está bien. Es como en las muñecas de juguete, cuyos ojos miran hacia abajo cuando les inclinas la cabeza hacia atrás. Se cree que el reflejo depende del tallo. Si es asimétrico o falta, hay una disfunción significativa del tallo. El libro advierte, con humor: antes de hacer la prueba, es inteligente asegurarse de que el paciente no tiene el cuello roto.
+
+Sexta parte: los casos clínicos de la pregunta cinco punto tres. Antes de empezar, recuerda la regla del capítulo nueve: en una lesión del tallo, el par craneal se afecta del mismo lado y las extremidades del lado contrario. Y la regla de los pisos: tres en el mesencéfalo, seis y siete en el puente, doce en el bulbo.
+
+Caso A. Hemiplejia derecha. Lengua débil del lado izquierdo, que se desvía hacia la izquierda al sacarla, con atrofia y fasciculaciones del lado izquierdo de la lengua. ¿Dónde está la lesión?
+...
+Piensa.
+...
+En el bulbo izquierdo, en la zona medial: la pirámide izquierda, que da la hemiplejia derecha porque todavía no cruza, y el nervio hipogloso izquierdo, que da la lengua izquierda.
+
+El truco de la bicicleta, del libro. Cuando empujas el lado derecho del manubrio, la rueda gira a la izquierda. Igual con la lengua: si el lado izquierdo está débil, el lado derecho empuja y la lengua se desvía hacia la izquierda. La lengua apunta al lado enfermo.
+
+Caso B. Lo mismo que A, más pérdida de la propiocepción. ¿Qué se agregó?
+...
+Piensa.
+...
+El lemnisco medio izquierdo. Esto ocurre en la oclusión de la arteria espinal anterior, que irriga la parte medial del bulbo. Aclaración: el libro dice que la pérdida es en las extremidades superiores derecha e izquierda. Con un lemnisco izquierdo lesionado esperarías la pérdida en las extremidades derechas. Probablemente es un error de traducción.
+
+Recuerda la entrepierna de Willis, en la unión del puente con el bulbo: de ahí bajan, sobre el bulbo, la espinal anterior, que es medial, la vertebral y la cerebelosa posteroinferior, que es la más lateral. Y el puente lo irrigan la basilar, la cerebelosa anteroinferior y la cerebelosa superior.
+
+Caso C. El más famoso. Ataxia del lado derecho. Pérdida del dolor y la temperatura en el lado derecho de la cara y en las extremidades izquierdas. Ronquera, dificultad para tragar, pérdida del gusto del lado derecho, vértigo y nistagmo. ¿Qué síndrome es?
+...
+Piensa.
+...
+El síndrome clásico de la arteria cerebelosa posteroinferior derecha, que se trombosa. Es el bulbo lateral derecho. Dato externo: también se llama síndrome de Wallenberg.
+
+Vamos síntoma por síntoma, como lo hace el libro. La ataxia derecha viene del tracto espinocerebeloso derecho, y el cerebelo trabaja del mismo lado. La pérdida de dolor en la cara derecha viene del tracto espinal y el núcleo del cinco derechos. La pérdida de dolor en las extremidades izquierdas viene del espinotalámico derecho, que ya cruzó. La ronquera y la disfagia vienen del núcleo ambiguo derecho. La pérdida del gusto, del núcleo solitario derecho. El vértigo y el nistagmo, de la irritación del núcleo vestibular. Fíjate en el patrón cruzado: la cara de un lado y el cuerpo del otro.
+
+Caso D. El ojo no puede abducir, no se mueve hacia afuera. Hay hemiplejia izquierda. ¿Dónde está la lesión?
+...
+Piensa.
+...
+En el puente derecho: el sexto par derecho y el tracto corticoespinal derecho.
+
+Caso E. Lo mismo que D, más una parálisis facial periférica total derecha.
+...
+Piensa.
+...
+En el puente derecho, que además incluye las fibras del siete. Recuerda que el facial rodea al núcleo del seis.
+
+Caso F. Lo mismo que E, más pérdida del sentido de la posición y la vibración del lado izquierdo.
+...
+Piensa.
+...
+En el puente, con afectación del lemnisco medio derecho.
+
+Caso G. Sordera izquierda progresiva, parálisis facial izquierda de neurona motora inferior, y ausencia de respuesta calórica fría en el lado izquierdo.
+...
+Piensa.
+...
+Un tumor del ángulo pontocerebeloso, el ángulo entre el puente, el bulbo y el cerebelo. Por ejemplo, un neuroma acústico, que afecta el siete y el ocho. Dato importante del libro: un defecto de audición indica una lesión del núcleo coclear, del ocho o de algo periférico, porque las lesiones centrales casi no afectan la audición, que tiene representación bilateral.
+
+Caso H. Parálisis del brazo y la pierna izquierdos y del músculo masetero derecho. Anestesia facial derecha. Anestesia de las extremidades izquierdas. Parálisis izquierda de la lengua y de los músculos faciales inferiores. Parálisis de la mirada conjugada a la izquierda.
+...
+Piensa.
+...
+Una lesión grande del puente derecho. Afecta el corticoespinal derecho, el núcleo motor del cinco derecho, que es pequeño y está confinado al puente y por eso falla el masetero derecho, el núcleo sensitivo del cinco derecho, el espinotalámico y el lemnisco medio. También los corticobulbares derechos antes de cruzar a los núcleos izquierdos del doce y del siete, y las vías de la mirada conjugada izquierda antes de cruzar.
+
+Caso I. Parálisis de los músculos faciales inferiores y de la extremidad superior derecha. El ojo izquierdo no puede aducir, con ptosis izquierda y pupila izquierda dilatada. La lengua se desvía hacia la derecha.
+...
+Piensa.
+...
+Una lesión del mesencéfalo izquierdo. Afecta la región media de la vía piramidal izquierda, con fibras corticobulbares que todavía no cruzaban al siete y al doce derechos, y las fibras del tercer par izquierdo, que dan la ptosis y la midriasis. Dato externo: es el síndrome de Weber.
+
+Caso J. El ojo izquierdo no aduce, hay visión doble al mirar a la derecha, y hemianestesia de todas las modalidades del lado derecho.
+...
+Piensa.
+...
+En el mesencéfalo izquierdo: el tercer par, más el lemnisco medio y el espinotalámico, que en el mesencéfalo están en contacto directo. En el bulbo están separados.
+
+Caso K. Dolor de cabeza del lado izquierdo, parálisis total del lado izquierdo de la cara, vértigo y pérdida de la audición izquierda, sin ningún otro déficit.
+...
+Piensa.
+...
+Un tumor del ángulo pontocerebeloso izquierdo, fuera del tallo.
+
+Caso L. Nistagmo, oftalmoplejía internuclear bilateral, escotoma central en el ojo derecho, debilidad de la pierna derecha con Babinski, incontinencia urinaria, ptosis derecha y dificultad para aducir el ojo derecho.
+...
+Piensa.
+...
+Hay que postular lesiones múltiples. Probablemente esclerosis múltiple. La otra gran causa de lesiones múltiples es el cáncer metastásico.
+
+Séptima parte: el hemisferio y los pares craneales, pregunta cinco punto cuatro. Si se destruye el hemisferio izquierdo, ¿qué pasa con cada par? El uno: pérdida del olfato del lado izquierdo, el mismo lado. El dos: hemianopsia homónima derecha. El tres, el cuatro y el seis: pérdida de la mirada conjugada hacia la derecha. El cinco: hemianestesia facial derecha, con un defecto motor pequeño. El siete: parálisis facial inferior derecha. El ocho: un defecto pequeño, por la representación bilateral. El nueve y el diez: nada significativo, por la inervación bilateral. El once: una pequeña disminución en la derecha. El doce: paresia variable de la lengua del lado contrario.
+
+Y el truco del libro para recordarlo: fíjate en qué maniobras te cuestan trabajo. A casi todos nos cuesta levantar una sola ceja, mover un solo ojo, morder con un solo lado, o tragar o hablar con un solo lado. Esas dificultades coinciden con los músculos que tienen inervación bilateral, y por eso no se paralizan con la lesión de un hemisferio.
+
+Octava parte: preguntas sueltas del libro.
+
+Cinco punto dos. Un paciente toma por mucho tiempo grandes dosis de estreptomicina, quinina y aspirina, y pierde la audición de los dos lados. ¿Por qué? Porque todos esos fármacos pueden dañar el nervio auditivo.
+
+Cinco punto ocho. Un paciente tiene el párpado izquierdo más alto que el derecho y la pupila izquierda más grande que la derecha. ¿Qué lesión es?
+...
+Piensa.
+...
+Un síndrome de Horner derecho. Del lado derecho hay ptosis, que hace ver más alto el párpado izquierdo, y miosis, que hace ver más grande la pupila izquierda. La apariencia engaña.
+
+Cinco punto trece, el reflejo corneal. Normalmente, al tocar cualquiera de las córneas parpadean los dos ojos. Si al tocar la córnea izquierda no parpadea ningún ojo, ¿qué nervio está afectado?
+...
+Piensa.
+...
+El trigémino que lleva la sensibilidad de esa córnea, la vía de entrada. Aclaración: la lógica indica el cinco izquierdo, aunque el PDF dice "derecho". Si al tocar la córnea derecha los dos parpadean bien, la salida motora está bien y el problema es la sensibilidad de la córnea izquierda.
+
+Cinco punto catorce. Si solo parpadea el ojo izquierdo, toques la córnea que toques, ¿qué nervio está afectado?
+...
+Piensa.
+...
+El siete derecho, la vía de salida. El ojo derecho nunca cierra.
+
+Cinco punto quince. Si te metes un dedo en el oído izquierdo y pones un diapasón vibrando en el centro de la frente, o simplemente zumbas, ¿qué oído escucha más fuerte?
+...
+Piensa.
+...
+El izquierdo. Simulaste una pérdida de conducción, y en ella la conducción por el hueso se acentúa. El tapón de cerumen, la membrana timpánica rota o los huesecillos dañados también producen una pérdida de conducción, a diferencia de la pérdida por daño del ocho.
+
+Cinco punto diecisiete. ¿Qué músculos elevan el ojo? El recto superior y el oblicuo inferior. Y lo descienden el recto inferior y el oblicuo superior. Aclaración: la traducción dice por error que estos últimos también lo elevan. Además, los rectos superior e inferior actúan al máximo cuando el ojo está desviado hacia afuera, hacia la sien. Los oblicuos actúan al máximo cuando el ojo está hacia adentro, hacia la nariz.
+
+Cinco punto doce. El núcleo mesencefálico del cinco es el único lugar donde los cuerpos de neuronas sensitivas primarias están dentro del sistema nervioso central, en vez de en un ganglio. Contiene la propiocepción del trigémino. ¿Es importante clínicamente? El libro responde: no.
+
+Examen del capítulo cinco. Seis preguntas.
+
+Uno. En la prueba calórica fría, ¿a quién corresponde la fase rápida?
+...
+Piensa.
+...
+A la corteza. La lenta es del tallo.
+
+Dos. ¿El nistagmo vertical es normal?
+...
+Piensa.
+...
+Nunca. Indica un trastorno del tallo.
+
+Tres. Lengua desviada a la derecha con atrofia y hemiplejia izquierda. ¿Dónde?
+...
+Piensa.
+...
+En el bulbo medial derecho: hipogloso derecho y pirámide derecha.
+
+Cuatro. Vértigo, disfagia, ronquera, cara derecha sin dolor y cuerpo izquierdo sin dolor. ¿Qué arteria?
+...
+Piensa.
+...
+La cerebelosa posteroinferior derecha.
+
+Cinco. Opción múltiple. Un paciente no abduce el ojo derecho y tiene hemiplejia izquierda. A, mesencéfalo izquierdo. B, puente derecho. C, bulbo derecho.
+...
+Piensa.
+...
+B, el puente derecho.
+
+Seis. Sordera unilateral progresiva con parálisis facial periférica del mismo lado.
+...
+Piensa.
+...
+Un neuroma acústico en el ángulo pontocerebeloso.
+
+Resumen auditivo del guion doce. El tallo es tonto y lento: hace la fase lenta hacia el oído con agua fría. La corteza es lista y rápida: regresa los ojos. En el letargo se pierde la fase rápida y queda la desviación. En el coma no hay nada. Un nistagmo normal en un supuesto coma es simulación. El nistagmo vertical siempre es anormal. Los ojos de muñeca prueban el tallo, si el cuello no está roto. En el tallo, el par craneal se afecta del mismo lado y las extremidades del otro. En el bulbo medial, el doce más la pirámide, por la espinal anterior, y la lengua apunta al lado enfermo. En el bulbo lateral, la posteroinferior: cara de un lado y cuerpo del otro, con ambiguo, solitario y vértigo. En el puente, el seis, el siete, el cinco motor y el lemnisco. En el mesencéfalo, el tres con la hemiplejia contraria. El ángulo pontocerebeloso es el neuroma acústico, con el siete y el ocho. Si hay muchas lesiones, piensa en esclerosis múltiple o en metástasis. Fin del guion doce.

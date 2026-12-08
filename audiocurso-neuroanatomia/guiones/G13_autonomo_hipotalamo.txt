@@ -1,0 +1,167 @@
+Audiocurso de Neuroanatomía. Guion trece. El sistema autónomo y el hipotálamo. Capítulo seis, páginas cuarenta y nueve a cincuenta y cuatro. Incluye el examen del capítulo.
+
+Objetivos. Vas a distinguir el simpático del parasimpático por su origen, sus neurotransmisores y sus efectos en cada órgano. Vas a saber qué hace el hipotálamo, cómo se conecta con la hipófisis y cuáles son los trastornos autónomos del libro, sobre todo el síndrome de Horner y la diabetes insípida.
+
+Primera parte: la idea general. El sistema autónomo regula las glándulas, el músculo liso y el músculo cardíaco. Tiene dos componentes. El simpático es catabólico, consume energía: es el de huir o pelear, el que responde al peligro, aumenta el gasto cardíaco y la fuerza de contracción y manda sangre a los músculos y al corazón. El parasimpático es anabólico, conserva energía: disminuye el gasto cardíaco y promueve la digestión y la absorción de alimentos.
+
+Imagina dos escenas. En la primera, un perro bravo te persigue por la calle: eso es el simpático. En la segunda, estás en la hamaca después de una comida, haciendo la digestión: eso es el parasimpático.
+
+Segunda parte: de dónde salen. Prioridad máxima.
+
+Los cuerpos de las neuronas preganglionares simpáticas están en las columnas intermediolaterales de la médula espinal, de D1 a L2. Repite: simpático, de D1 a L2, toracolumbar.
+
+Las del parasimpático ocupan posiciones parecidas en la médula, pero de S2 a S4. Y además, los pares craneales tres, siete, nueve y diez tienen componentes parasimpáticos. El tres contrae la pupila y el cuerpo ciliar. El siete da lágrimas y saliva. El nueve, saliva. El diez es el vago y sus ramificaciones. Repite: parasimpático, craneosacro: pares tres, siete, nueve y diez, y de S2 a S4.
+
+Pregunta. ¿De qué niveles medulares sale el simpático?
+...
+Piensa.
+...
+De D1 a L2.
+
+Tercera parte: el camino. Para repartirse por todo el cuerpo, las fibras simpáticas salen de la médula entre D1 y L2 y entran a la cadena ganglionar paravertebral. Por esa cadena pueden subir y bajar grandes distancias antes de hacer sinapsis. La cadena simpática va desde el foramen magno hasta el cóccix, así que lleva fibras simpáticas a los puntos más lejanos del cuerpo. Imagina una vía de tren a cada lado de la columna, con estaciones, que va desde el cuello hasta la colita.
+
+Las fibras parasimpáticas llegan a áreas muy amplias gracias al vago.
+
+Cuarta parte: las neuronas y los neurotransmisores. Los dos sistemas tienen dos neuronas entre la médula y la periferia. La primera sinapsis es colinérgica en los dos: usa acetilcolina. En el simpático, esa sinapsis está en la cadena paravertebral o más lejos, en los plexos ganglionares. Aclaración: en el Snell esos plexos se llaman prevertebrales; la traducción repite "paravertebrales". En el parasimpático, la sinapsis está muy cerca del órgano o dentro de él.
+
+La sinapsis final del parasimpático usa acetilcolina. La sinapsis final del simpático usa noradrenalina, con la excepción de ciertas sinapsis, como las de las glándulas del sudor, que usan acetilcolina.
+
+Y una regla del libro: las funciones secretoras en general se estimulan con fibras colinérgicas.
+
+Pregunta. ¿Qué neurotransmisor usa la sinapsis final del simpático en las glándulas sudoríparas?
+...
+Piensa.
+...
+Acetilcolina. Es la excepción.
+
+Quinta parte: los efectos, órgano por órgano. En lugar de una tabla, te lo digo en parejas.
+
+El ojo. El simpático dilata la pupila: midriasis. El parasimpático contrae la pupila, miosis, y contrae el músculo ciliar para la acomodación.
+
+Las glándulas lagrimales y salivales. El parasimpático estimula su secreción. El simpático no tiene un efecto significativo.
+
+El corazón. El simpático aumenta el gasto cardíaco y la fuerza de contracción ventricular. El parasimpático disminuye el gasto.
+
+Los vasos. El simpático dilata los vasos del corazón y de los músculos esqueléticos, y contrae los de la piel y del aparato digestivo. El parasimpático no tiene un efecto significativo. Piensa en el perro bravo: necesitas sangre en las piernas y el corazón, no en la piel ni en el estómago.
+
+Los pulmones. El simpático dilata los bronquios. El parasimpático los contrae y estimula la secreción bronquial.
+
+El tubo digestivo. El simpático inhibe la motilidad y la secreción. El parasimpático las estimula.
+
+Los esfínteres digestivos. El simpático los contrae. El parasimpático los relaja.
+
+La médula suprarrenal. El simpático estimula la secreción de adrenalina, y curiosamente lo hace con fibras colinérgicas. El parasimpático no tiene efecto significativo.
+
+La vejiga. El parasimpático la contrae. Para el simpático, el libro pone un signo de interrogación.
+
+Los órganos sexuales. El parasimpático es responsable de la erección del pene y del clítoris. El simpático es responsable de la eyaculación. Truco mío: P de parasimpático, primero, la erección; S de simpático, sigue, la eyaculación. Dato externo: en inglés se dice point and shoot, apuntar y disparar.
+
+Y una escena del libro: en caso de miedo extremo, los dos sistemas actúan a la vez. Hay un vaciamiento involuntario de la vejiga y del recto, que es parasimpático, junto con una respuesta simpática generalizada. Dicho en mexicano: del susto, te haces del baño mientras el corazón te late a mil.
+
+Sexta parte: la secuencia extraña. El libro dice que si avanzas desde la punta de la cola de la médula hacia la cabeza, encuentras primero un área parasimpática, de S2 a S4. Luego una simpática, de D1 a L2. Luego una parasimpática, en los pares diez, nueve, siete y tres. Luego, sucesivamente, una simpática y una parasimpática más. El autor la llama una secuencia alternada algo extraña. Esas dos últimas áreas son la parte posterior y la anterior del hipotálamo: el hipotálamo posterior es simpático y el anterior, parasimpático.
+
+Repite: para, simpático, para, simpático, para. Sacro, toracolumbar, craneal, hipotálamo posterior, hipotálamo anterior.
+
+Séptima parte: el hipotálamo. El libro dice que es una estructura del tamaño de la uña del pulgar, y que es el control principal del sistema autónomo. Si se estimula o se lesiona, no produce efectos aislados sobre un músculo o una glándula, sino acciones organizadas de todo el sistema: reacciones de miedo o de rabia, huida o pelea, aumento o disminución del apetito, alteraciones de la función sexual y del control de la temperatura. Por ejemplo, si estimulas el hipotálamo posterior, el cuerpo conserva y aumenta su temperatura, porque se contraen los vasos de la piel.
+
+El circuito de Papez. El hipotálamo está conectado con la corteza, el tallo y el tálamo por muchos circuitos. El libro muestra el circuito de Papez, que se cree relacionado con los procesos conscientes de felicidad, las emociones. Comunica el hipocampo, el hipotálamo, el tálamo y la corteza cerebral. Fíjate en que también le llega el olfato, que tiene un papel en las emociones. El libro dice que es evidente si alguna vez viste a dos perros olerse uno al otro, o si pasaste por la sección de perfumes de una tienda departamental.
+
+Dos síndromes del alcohólico. El síndrome de Wernicke aparece en pacientes con alcoholismo y desnutrición. Hay parálisis de los movimientos de los ojos, marcha atáxica y alteración del estado de conciencia, asociados a hemorragias en el hipotálamo y otras regiones. El síndrome de Korsakoff también aparece en alcohólicos: pérdida de memoria, confusión y fabulación, es decir, inventar recuerdos, asociados a lesiones de los cuerpos mamilares y las áreas cercanas.
+
+Truco mío: Wernicke, tres cosas que se ven: ojos, marcha y conciencia. Korsakoff, tres cosas que se cuentan: no recuerda, se confunde e inventa.
+
+Octava parte: el hipotálamo y la hipófisis. El hipotálamo está junto a la hipófisis, y un trastorno de uno puede afectar a la otra.
+
+La hipófisis posterior. Le llegan fibras nerviosas de dos núcleos del hipotálamo. El núcleo paraventricular secreta oxitocina. El núcleo supraóptico secreta la hormona antidiurética, la vasopresina. Estas hormonas se fabrican en las neuronas, viajan por los axones y se liberan en las terminaciones nerviosas, dentro de la hipófisis posterior.
+
+Truco mío: paraventricular, la de parto: oxitocina. Supraóptico, el que "supra" o ahorra agua: antidiurética.
+
+La hipófisis anterior no tiene conexiones nerviosas. En su lugar, el hipotálamo produce factores liberadores que pasan a la circulación portal y viajan hasta la hipófisis anterior. Ahí estimulan las células que secretan varias hormonas: la adrenocorticotrópica, la tirotrópica, la somatotrópica u hormona del crecimiento, la foliculoestimulante y la luteinizante.
+
+Pregunta. ¿Qué núcleo produce la hormona antidiurética?
+...
+Piensa.
+...
+El supraóptico. Y el paraventricular, la oxitocina.
+
+Novena parte: los trastornos autónomos. El libro da siete.
+
+Uno. El síndrome de Riley-Day, o disautonomía familiar: menos lágrimas, episodios de fiebre muy alta y vómitos, gusto disminuido y una relativa insensibilidad emocional.
+
+Dos. El síndrome adiposo genital: obesidad y desarrollo retrasado de los caracteres sexuales secundarios, a veces por lesiones del hipotálamo.
+
+Tres. La pubertad precoz, que puede deberse a un tumor del hipotálamo.
+
+Cuatro. El resfriado común: la fiebre parece deberse a una influencia sobre el hipotálamo.
+
+Cinco. Los tumores de la hipófisis. Algunos no secretan y destruyen la hipófisis y el hipotálamo por extensión directa: el adenoma cromófobo y el craneofaringioma. Otros tienen tejido glandular funcionante y producen el efecto contrario, hipersecreción: el adenoma acidófilo y el basófilo.
+
+Seis. La diabetes insípida. La vasopresina, u hormona antidiurética, hace que el riñón reabsorba agua. Si un tumor invasivo interfiere con su producción, aparece la diabetes insípida, con muchísima sed. El libro dice que se toman cerca de veinte litros al día.
+
+Siete. El síndrome de Horner. Es la interrupción de los nervios simpáticos cervicales y, en algunos casos, de sus orígenes centrales en la médula y el tallo. Produce ptosis, miosis y disminución del sudor del lado afectado de la cara. Truco mío: PAM. Ptosis, anhidrosis, miosis. A veces lo produce un tumor del vértice del pulmón, el tumor de Pancoast, que corta las fibras en su camino desde el ganglio cervical hasta la arteria carótida, rumbo a la órbita.
+
+Aclaración: el glosario del libro agrega exoftalmia al Horner. Es un error: el Horner no produce un ojo saltón. Quédate con ptosis, miosis y anhidrosis.
+
+Y el libro menciona otra cosa: hay cirugías que interrumpen la inervación simpática de las piernas para aumentar la circulación en la insuficiencia vascular.
+
+Décima parte: las preguntas del capítulo seis.
+
+Seis punto uno. Una lesión de la cola de caballo a nivel de L5, ¿afecta fibras simpáticas o parasimpáticas?
+...
+Piensa.
+...
+Parasimpáticas. La última raíz simpática sale en L2. Las parasimpáticas, de S2 a S4, bajan por la cola de caballo.
+
+Seis punto dos. ¿Cómo se ve el ojo? En un Horner derecho: miosis con ptosis ligera. En una lesión del tercer par derecho: pupila fija y dilatada con ptosis marcada. En una lesión del siete derecho: no hay cambios pupilares, y la hendidura entre los párpados puede estar un poco más abierta porque se pierde el tono del músculo orbicular.
+
+Truco: ptosis leve con pupila chica, Horner. Ptosis grande con pupila grande, tercer par.
+
+Seis punto tres. ¿Por qué algunos pacientes tienen una pupila contraída durante la migraña?
+...
+Piensa.
+...
+Porque el edema de la arteria carótida durante el ataque puede comprimir los nervios simpáticos que viajan con la carótida y sus ramas. Es un Horner parcial.
+
+Seis punto cuatro. ¿Qué es el locus coeruleus? Es el núcleo de norepinefrina del tallo, cerca del núcleo mesencefálico del cinco. Se proyecta a extensas áreas del cerebro y podría modular su función en general.
+
+Seis punto cinco. ¿Qué es la formación reticular? El libro dice, con humor, que es simplemente cualquier área de sustancia gris que todavía no tiene nombre en los diagramas. Conforme sabemos más y ponemos más nombres, la formación reticular se va haciendo más chica. Tiene funciones motoras, sensitivas y autónomas importantes, por ejemplo los centros del bulbo que controlan la frecuencia cardíaca y la presión arterial. Por ella pasan vías multisinápticas que llevan información simpática del hipotálamo a la médula. Por eso se puede tener un Horner por una lesión del tallo. Además, se han encontrado endorfinas, sustancias parecidas a los opiáceos, en la sustancia gris que rodea el acueducto y en la línea media del tallo, relacionadas con el alivio del dolor.
+
+Examen del capítulo seis. Seis preguntas.
+
+Uno. ¿De dónde sale el parasimpático?
+...
+Piensa.
+...
+De los pares tres, siete, nueve y diez, y de S2 a S4.
+
+Dos. Opción múltiple. ¿Qué hace el simpático en la pupila? A, miosis. B, midriasis. C, acomodación.
+...
+Piensa.
+...
+B, midriasis.
+
+Tres. ¿Qué sistema produce la erección?
+...
+Piensa.
+...
+El parasimpático. La eyaculación es del simpático.
+
+Cuatro. ¿Cuáles son los tres signos del Horner?
+...
+Piensa.
+...
+Ptosis, miosis y anhidrosis. PAM.
+
+Cinco. Un paciente orina muchísimo y toma unos veinte litros de agua al día, después de un tumor que invadió el hipotálamo. ¿Qué tiene?
+...
+Piensa.
+...
+Diabetes insípida, por falta de hormona antidiurética.
+
+Seis. ¿Qué lesión se asocia al síndrome de Korsakoff?
+...
+Piensa.
+...
+Los cuerpos mamilares.
+
+Resumen auditivo del guion trece. El simpático es huir o pelear y gasta energía; el parasimpático es descansar y digerir y la ahorra. El simpático sale de D1 a L2 y recorre la cadena desde el foramen magno hasta el cóccix. El parasimpático sale de los pares tres, siete, nueve y diez y de S2 a S4, y hace sinapsis junto al órgano. La primera sinapsis siempre es colinérgica. La final del parasimpático es acetilcolina; la del simpático es noradrenalina, salvo el sudor. Lo secretor es colinérgico. El simpático dilata la pupila y los bronquios, acelera el corazón, frena el intestino y cierra los esfínteres; el parasimpático hace lo contrario. Parasimpático, la erección; simpático, la eyaculación. El hipotálamo es como la uña del pulgar: el posterior es simpático y el anterior, parasimpático. Papez es la emoción y huele. Wernicke: ojos, marcha y conciencia. Korsakoff: memoria, confusión y fabulación, en los cuerpos mamilares. El paraventricular da oxitocina y el supraóptico, antidiurética, las dos a la hipófisis posterior. La hipófisis anterior recibe por la vía portal. Sin antidiurética, diabetes insípida con veinte litros. Horner es PAM, ptosis, anhidrosis y miosis, por ejemplo por un Pancoast. Fin del guion trece.

@@ -1,0 +1,171 @@
+Audiocurso de Neuroanatomía. Guion dieciséis. Repaso clínico: cómo localizar una lesión, nervios periféricos y vocabulario. Capítulo nueve y glosario, páginas sesenta a setenta.
+
+Objetivos. Vas a aplicar los principios de localización del libro para decidir si una lesión está en la corteza, la cápsula interna, el cerebelo, los ganglios basales, el tallo, la médula o un nervio periférico. Vas a reconocer las lesiones de los principales nervios periféricos y a repasar los términos del glosario.
+
+Primera parte: las reglas de localización. Pregunta nueve punto uno del libro: ¿qué principios generales sirven para localizar una lesión? Te los doy como reglas.
+
+Regla uno. Cerebelo y ganglios basales. Producen problemas motores, específicamente alteraciones en la calidad del movimiento coordinado, no parálisis. Si no hay parálisis pero el movimiento es torpe o involuntario, piensa en ellos.
+
+Regla dos. Corteza cerebral y cápsula interna. Producen defectos sensitivos y motores del lado contrario. Puede ser difícil diferenciar una de otra. La pista: si hay una disfunción de nivel más alto, sobre todo una agnosia o una apraxia, apunta a la corteza.
+
+Regla tres. Médula espinal. Una lesión de un lado produce parálisis del mismo lado y pérdida del dolor y la temperatura del lado contrario, por debajo de la lesión. Es el Brown-Séquard.
+
+Regla cuatro. Tallo cerebral. Una lesión de un lado produce parálisis contralateral de neurona motora superior, pérdida contralateral de la propiocepción y del dolor y la temperatura por debajo de la cabeza, y defectos de pares craneales del mismo lado.
+
+Regla cinco. El foramen magno como frontera. Si hay un par craneal afectado, la lesión está por encima del foramen magno. Si hay dolor radicular a lo largo de una extremidad, sugiere que está por debajo, aunque ese dolor también puede deberse a otros problemas sin relación.
+
+Regla seis. La firma del tallo. Un defecto de un par craneal de un lado con defectos motores o sensitivos de las extremidades del lado contrario confirma que la lesión está en el tallo, no en la corteza ni en la cápsula interna.
+
+Regla siete. Nervio periférico. Produce un defecto motor y sensitivo del mismo lado. Se distingue de las lesiones de la corteza y de la cápsula interna por los signos de neurona motora inferior y porque el defecto sigue la distribución de un dermatoma.
+
+Regla ocho. Raíz contra nervio. Cortar una sola raíz espinal casi no produce defecto, porque los dermatomas de las raíces vecinas se superponen. Puede hacer falta cortar tres o más raíces para producir un defecto importante. Un nervio periférico, en cambio, es una mezcla de fibras de varias raíces, así que su déficit tiene una forma distinta.
+
+Ejercicio. Te doy un caso y tú dices el nivel.
+
+Caso uno. Parálisis facial periférica derecha con hemiplejia izquierda.
+...
+Piensa.
+...
+Tallo: el puente derecho. Un par de un lado y las extremidades del otro.
+
+Caso dos. Hemiplejia derecha con afasia y apraxia.
+...
+Piensa.
+...
+Corteza izquierda. La apraxia apunta a la corteza.
+
+Caso tres. Ataxia de la mano izquierda sin debilidad.
+...
+Piensa.
+...
+Cerebelo izquierdo.
+
+Caso cuatro. Debilidad con atrofia y pérdida sensitiva en el territorio de un solo nervio del brazo.
+...
+Piensa.
+...
+Nervio periférico.
+
+Segunda parte: los nervios periféricos. La figura cincuenta y cuatro del libro. Te los doy en el orden del libro, con su función perdida.
+
+Nervio radial, de C5 a C8. Se pierde la extensión del codo y de la muñeca: el paciente tiene la muñeca caída. También la extensión de los dedos y de las articulaciones metacarpofalángicas, y el reflejo del tríceps. Imagen: la muñeca colgando como la de un mesero que sostiene una charola invisible.
+
+Nervio mediano, de C6 a C8. Se pierde la flexión de la muñeca, del pulgar, del índice y del medio, la oposición del pulgar, la pronación del antebrazo y la capacidad de doblar la muñeca hacia el pulgar. Hay atrofia de la eminencia tenar, la bola del pulgar. El libro aclara que, cuando el daño está en la muñeca, como en el síndrome del túnel del carpo, la flexión no se afecta.
+
+Nervio cubital, de C8 a D1. Se pierde la flexión de la muñeca, del anular y del meñique, la capacidad de doblar la muñeca hacia el meñique, y la aducción y la abducción de los dedos, o sea, juntarlos y separarlos. Hay atrofia de la eminencia hipotenar, en la base del anular y del meñique.
+
+Nervio musculocutáneo, de C5 a C6. Se pierde la flexión del codo por el bíceps, la supinación del antebrazo y el reflejo del bíceps.
+
+Nervio axilar, de C5 a C6. Se pierde la capacidad de mover el brazo hacia afuera, hacia delante y hacia atrás. Hay atrofia del deltoides.
+
+El nervio del serrato mayor, el torácico largo o de Bell, de C5 a C7. Se pierde la capacidad de elevar el brazo por encima del plano horizontal, y la escápula se sale de su posición normal. Dato externo: es la escápula alada.
+
+Nervio femoral, de L2 a L4. Se pierde la extensión de la rodilla y la flexión de la cadera. Aclaración: el libro dice extensión y flexión de la rodilla, pero el femoral solo extiende la rodilla.
+
+Nervio obturador, de L2 a L4. Se pierde la aducción de la cadera: al caminar, la pierna del paciente se va hacia afuera.
+
+Nervio ciático, de L4 a S3. Se pierde la flexión de la rodilla, además de las funciones de sus ramas, el tibial y el peroneo común.
+
+Nervio peroneo común. Se pierde la eversión del pie y la dorsiflexión del tobillo y de los dedos. El paciente tiene el pie caído y una marcha ruidosa, porque el pie golpea el piso. El libro dice que este nervio se afecta con mucha frecuencia.
+
+Pregunta. Un paciente tiene la muñeca caída y no puede extender los dedos. ¿Qué nervio?
+...
+Piensa.
+...
+El radial.
+
+Pregunta. Atrofia de la eminencia hipotenar y no puede separar los dedos.
+...
+Piensa.
+...
+El cubital.
+
+Pregunta. Pie caído con marcha ruidosa.
+...
+Piensa.
+...
+El peroneo común.
+
+Tercera parte: las respuestas de las figuras cincuenta y seis a sesenta y uno. Las figuras son dibujos con zonas sombreadas que no puedes ver en audio, pero las respuestas del libro te sirven de repaso.
+
+Arteria cerebral anterior derecha: pierna izquierda. Arteria cerebral media derecha: cara y brazo izquierdos. Esclerosis lateral amiotrófica: afecta primero las partes distales. Neuropatía periférica: guante y calcetín. Tabes dorsal. Brown-Séquard izquierdo en D11. Dolor radicular de C5 y C6. Siringomielia de C5 a D2, a menudo con atrofia de los músculos pequeños de la mano. Sección total de la médula en D11; el libro dice que un tumor de la línea media puede dar algo parecido, aunque menos denso. Anemia perniciosa, que suele empezar con adormecimiento y punzadas en las partes distales. Guillain-Barré, que suele ascender desde las piernas. Polio. Nervio radial. Nervio mediano. Nervio cubital. Lesión de la cola de caballo de S2 a S4. Bulbo izquierdo, el caso cinco punto tres B. Arteria cerebelosa posteroinferior, que puede quitar también el dolor de la cara. Puente caudal derecho. Nervio peroneo común. Esclerosis múltiple, en la que no es posible una lesión única. Puente derecho, el caso cinco punto tres H. Y mesencéfalo izquierdo, los casos cinco punto tres I y J.
+
+Cuarta parte: simulación contra histeria. Pregunta nueve punto tres. La simulación es fingir síntomas a voluntad. Los síntomas histéricos son psicológicos y reales en la mente del paciente, aunque el examen no tenga sentido fisiológico. A veces es difícil distinguirlas, y lo mejor es llamar al cuadro "no fisiológico". Pero cuidado: un paciente puede tener una lesión orgánica real además de la histeria. Por ejemplo, una hemiparesia izquierda real puede ir acompañada de síntomas no fisiológicos, como dolor de cabeza izquierdo y pérdida del olfato, la audición, la visión y el gusto del lado izquierdo. La presencia de algunos síntomas no fisiológicos no debe llevar al examinador a descartar todo el cuadro.
+
+Quinta parte: el vocabulario. Te leo los términos más útiles del glosario. Repite cada definición.
+
+Anestesia: ausencia de sensación.
+
+Aneurisma: una bolsa formada por la dilatación de la pared de una arteria, llena de sangre.
+
+Babinski: el dedo gordo se va hacia arriba y los demás se abren en abanico al acariciar la planta. Indica una lesión de neurona motora superior.
+
+Dermatoma: el segmento de piel inervado por un segmento de la médula.
+
+Estereognosia: reconocer los objetos por su forma y consistencia con los ojos cerrados.
+
+Propiocepción: sentir la posición y el movimiento del cuerpo con los ojos cerrados.
+
+Fasciculación: una contracción brusca y visible de un músculo, en las lesiones de neurona motora inferior.
+
+Fibrilación: una contracción fina, raramente visible, de fibras musculares sueltas, también de neurona motora inferior.
+
+Hemianopsia homónima: el paciente ve con los dos ojos la misma mitad del campo.
+
+Hemianopsia bitemporal: ceguera de la mitad temporal del campo en los dos ojos.
+
+Cisura calcarina: la cisura horizontal del lóbulo occipital que separa la proyección de la retina superior, arriba, de la retina inferior, abajo.
+
+Homúnculo: la representación invertida del cuerpo en la corteza.
+
+Miosis: pupila contraída. Ptosis: párpado caído.
+
+Neologismo: una palabra nueva, o una vieja con un significado nuevo. Circunloquio: usar muchas palabras para algo que se dice en una o dos.
+
+Neuroma acústico: un tumor de las células de Schwann del nervio auditivo.
+
+Oliva: el núcleo olivar inferior del bulbo.
+
+Pretectum: el área junto al colículo superior.
+
+Tracto corticobulbar: la vía motora de la corteza a los núcleos del tallo.
+
+Uncus: una porción del lóbulo temporal relacionada con el olfato. Sus crisis epilépticas se caracterizan por olores desagradables. Está cerca del tercer par y, si se hernia, lo comprime.
+
+Estupor: el grado de depresión de la conciencia entre el letargo y el coma.
+
+Paresia: debilidad parcial. La parálisis es total.
+
+Examen del capítulo nueve. Cinco preguntas.
+
+Uno. ¿Qué indica la presencia de un par craneal afectado?
+...
+Piensa.
+...
+Que la lesión está por encima del foramen magno.
+
+Dos. ¿Qué pista separa una lesión cortical de una de la cápsula interna?
+...
+Piensa.
+...
+La disfunción de nivel alto, como la agnosia o la apraxia, que indica corteza.
+
+Tres. Opción múltiple. Atrofia tenar con pérdida de la oposición del pulgar. A, radial. B, mediano. C, cubital.
+...
+Piensa.
+...
+B, el mediano.
+
+Cuatro. ¿Por qué cortar una sola raíz espinal casi no da síntomas?
+...
+Piensa.
+...
+Porque los dermatomas vecinos se superponen.
+
+Cinco. ¿Qué diferencia hay entre la simulación y la histeria?
+...
+Piensa.
+...
+La simulación es fingir a voluntad. En la histeria, los síntomas son reales en la mente del paciente.
+
+Resumen auditivo del guion dieciséis. El cerebelo y los ganglios basales alteran la calidad del movimiento, sin parálisis. La corteza y la cápsula interna producen déficit contralateral, y la agnosia o la apraxia delatan a la corteza. La médula produce parálisis del mismo lado y pérdida del dolor del lado contrario. El tallo produce un par craneal del mismo lado y extremidades del lado contrario. Un par craneal significa por encima del foramen magno; el dolor radicular, por debajo. El nervio periférico produce un déficit del mismo lado, con neurona motora inferior y dermatoma. Una raíz sola casi no da síntomas. El radial deja la muñeca caída. El mediano, la atrofia tenar y la falta de oposición. El cubital, la atrofia hipotenar y no poder separar los dedos. El axilar, el deltoides. El musculocutáneo, el bíceps. El obturador, la aducción de la cadera. El femoral, la extensión de la rodilla. El peroneo, el pie caído. Simular es fingir; la histeria es real en la mente. Fin del guion dieciséis.

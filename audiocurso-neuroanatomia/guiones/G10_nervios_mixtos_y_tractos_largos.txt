@@ -1,0 +1,145 @@
+Audiocurso de Neuroanatomía. Guion diez. Los nervios mixtos cinco, siete, nueve y diez, los núcleos solitario y ambiguo, el facial central y el periférico, y los tractos largos. Examen del capítulo cuatro. Páginas veintinueve a treinta y siete.
+
+Objetivos. Vas a entender el trigémino, los cuatro componentes del facial y la diferencia entre el núcleo solitario y el ambiguo. Vas a distinguir una parálisis facial central de una periférica y vas a conocer los tractos largos del tallo.
+
+Primero, un cuento del libro: el dilema del tallo cerebral. Había una vez un tallo cerebral que tenía un dilema. Sabía dónde ponía su núcleo visceral, pero no estaba seguro de qué significaba visceral. Sabía que visceral quería decir músculo liso, músculo cardíaco y glándulas. Pero en el lenguaje de la calle, visceral también quiere decir entrañas, el tubo digestivo. Eso tiene sentido, porque el estómago y el intestino son músculo liso. ¿Y la faringe? La faringe tiene músculo estriado, somático, pero forma parte del tubo digestivo. ¿Es visceral o somática? Indeciso, el tallo inventó una categoría intermedia: el núcleo somático visceral, que puso dentro del área visceral pero desplazado.
+
+Todos los nervios mixtos tienen ese componente somático visceral relacionado con el tubo digestivo. El cinco mastica. El siete mueve los labios. El nueve y el diez tragan. Aunque el siete también cierra el ojo, que no tiene nada que ver con comer, el tallo los clasificó a todos como somático viscerales.
+
+Segunda parte: el trigémino, nervio craneal cinco. Tiene dos componentes. Uno motor, que en realidad es somático visceral, para masticar. Su núcleo motor es redondo y está confinado al puente. Y uno sensitivo, somatosensitivo, con un núcleo larguísimo que se extiende hasta el bulbo y se continúa con el asta posterior de la médula espinal. Como el núcleo es tan largo, hace falta un tracto, el tracto espinal del cinco, que lleve las fibras a lo largo del núcleo.
+
+Ojo con esto: todas las fibras del cinco, motoras y sensitivas, entran al tallo a nivel del puente. Una vez adentro, algunas fibras sensitivas bajan por el tracto espinal del cinco, por el bulbo y hasta la médula cervical, para hacer sinapsis en la parte baja del núcleo largo.
+
+La distribución sensitiva del trigémino es como una máscara facial. Incluye la piel y también los tejidos profundos de la cara. El libro dice que lo sabe cualquiera que haya eructado un refresco por la nariz, o que haya recibido anestesia en el dentista. Visualiza una máscara de luchador mexicano cubriendo la cara: todo eso, por fuera y por dentro, es trigémino. La parte de atrás de la cabeza no es del trigémino: es del segundo nervio cervical, C2.
+
+Dentro del núcleo, las modalidades se ordenan de arriba abajo, del pico a la cola: propiocepción arriba, tacto en medio y dolor abajo. Por eso funciona la tractotomía. En la neuralgia del trigémino, un dolor facial constante, se corta el tracto del cinco a nivel del bulbo, y se pierde el dolor sin un gran cambio de las otras modalidades. Las tres ramas del trigémino están representadas a lo largo de todo el núcleo.
+
+Las conexiones centrales del cinco, página treinta y tres. Como todas las vías sensitivas conscientes, el trigémino hace sinapsis del mismo lado, en su núcleo, y luego cruza al lado opuesto para formar el lemnisco trigeminal, que sube junto al lemnisco medio. Consecuencias. Si destruyes un hemisferio cerebral, se pierde la sensibilidad del lado opuesto del cuerpo, incluida la cara. Si destruyes la mitad del tallo, se pierde la sensibilidad consciente del lado opuesto por debajo de la cabeza, por el lemnisco medio y el espinotalámico. Y además disminuye la sensibilidad de la cara del mismo lado, por el núcleo y el tracto del cinco, y también la del lado contrario, por el lemnisco trigeminal que ya había cruzado.
+
+Pregunta. ¿Dónde está el núcleo motor del trigémino?
+...
+Piensa.
+...
+En el puente. Es redondo y confinado al puente.
+
+Tercera parte: el facial, nervio craneal siete. Tiene cuatro componentes. El libro los cuenta así.
+
+Componente uno: el motor, somático visceral. Es el más importante y está en el puente. Y aquí viene la historia más famosa del libro. Este nervio malo, pervertido, se enteró de que se podía tener sexo en el cuarto ventrículo, y en un desarrollo precoz empezó a crecer en dirección contraria, hacia el cuarto ventrículo. Al llegar se dio cuenta de que había entendido mal. No era sexo: era seis. Así que el nervio facial dio media vuelta alrededor del núcleo del sexto par y salió hacia delante y hacia los lados.
+
+Traducción anatómica: las fibras motoras del facial dan una vuelta, como un gancho o una rodilla, alrededor del núcleo del abducens, en el piso del cuarto ventrículo, en el puente. Consecuencia clínica: una lesión en esa zona del puente suele afectar al seis y al siete juntos.
+
+Componente dos: el visceral motor. Son los núcleos salivales superiores. El libro dice: el nervio facial, dueño y señor de la expresión facial, llora cuando está triste y escupe cuando tiene coraje. Es responsable del lagrimeo y de la salivación.
+
+Componente tres: el somatosensitivo. Es pequeñito: siente alrededor del oído externo. De hecho, los componentes somatosensitivos del siete, del nueve y del diez se limitan al oído externo. El resto de la cara es del cinco, y la parte de atrás de la cabeza, de C2. Aclaración: la traducción dice "nervio craneal dos", pero se refiere al segundo nervio cervical. Todas estas fibras sensitivas, aunque vengan del siete, del nueve o del diez, llegan al núcleo sensitivo del cinco, que se sigue llamando del cinco porque el trigémino aporta casi todo.
+
+Componente cuatro: el visceral sensitivo. Es el gusto de los dos tercios anteriores de la lengua, y llega al núcleo solitario.
+
+Repitamos los cuatro componentes del facial. Mueve la cara. Llora y escupe. Siente un poquito del oído externo. Saborea los dos tercios anteriores de la lengua.
+
+Cuarta parte: el núcleo solitario y el núcleo ambiguo. Prioridad máxima.
+
+El núcleo solitario es el núcleo visceral sensitivo. Está solitariamente confinado al bulbo, en el área visceral sensitiva. ¿Por qué no se llama simplemente núcleo visceral sensitivo del siete? Porque lo comparten tres pares: el siete, el nueve y el diez. Recuerda que en el bulbo los núcleos son alargados y se comparten. Recibe tres cosas: el gusto de los pares siete, nueve y diez; la información del seno y del cuerpo carotídeo, por el nueve; y el enorme retorno sensitivo de las vísceras por el vago.
+
+El núcleo ambiguo está en el área somático visceral motora del bulbo, así que su función es somático visceral: tragar, con el nueve y el diez, y hablar, con el diez. ¿Por qué se llama ambiguo? Porque al explorar al paciente es muy difícil distinguir el nueve del diez: los dos participan en el reflejo nauseoso y se exploran juntos. El autor dice que podrías intentar distinguirlos probando el gusto en el tercio posterior de la lengua o en la epiglotis, pero correrías el gran riesgo de que el paciente te vomite encima.
+
+Dato del libro: el habla no siempre se afecta mucho con una lesión del diez, aunque haya parálisis unilateral de una cuerda vocal.
+
+La frase que tienes que grabarte, palabra por palabra: solitario es sensitivo siete, nueve y diez. Ambiguo es motor nueve y diez. Otra vez: solitario es sensitivo siete, nueve, diez. Ambiguo es motor nueve, diez.
+
+Y la aplicación clínica: el vértigo. El vértigo, la sensación de que todo gira, tiene dos causas principales. A veces es un problema del aparato vestibular del oído interno. Otras veces es un problema del núcleo vestibular del tallo. El solitario y el ambiguo están cerca del núcleo vestibular. Entonces, si el paciente tiene vértigo y además dificultad para tragar, para hablar y alteración del gusto, aumenta la sospecha de una lesión del tallo, como el síndrome de la arteria cerebelosa posteroinferior.
+
+Pregunta. Una paciente dice que su núcleo ambiguo no se siente bien. ¿Qué síntomas tiene? Es la pregunta cinco punto uno del libro.
+...
+Piensa.
+...
+Ronquera y dificultad para tragar.
+
+Quinta parte: el glosofaríngeo y el vago. El nueve y el diez tienen cada uno sus propios ganglios superior e inferior. La deglución se reparte entre el nueve y el diez, pero el control de la laringe es solo del diez. El vago es un vagabundo que viaja lejos: inerva los pulmones, el corazón y las vísceras abdominales hasta el ángulo esplénico del colon. Y el diez tiene dos núcleos motores. El núcleo motor dorsal es autónomo, para sus muchísimas funciones viscerales. El núcleo ambiguo es para tragar y para la laringe.
+
+Sexta parte: la parálisis facial central y la periférica. Esto es de prioridad máxima.
+
+Primero la imagen del libro, la figura treinta. El nervio siete es un gancho que jala el párpado hacia abajo y cierra el ojo. El nervio tres son tres pilares que sostienen el párpado arriba y abren el ojo. El autor dice que este es el punto clínico vital. El siete cierra, el tres abre.
+
+Ahora, la lesión de neurona motora inferior del siete, o sea, del propio nervio o de su núcleo. Como el siete inerva toda la mitad de la cara, incluidos el párpado y la ceja, se paraliza la hemicara completa. La frente de ese lado se ve planchada, sin arrugas. El ojo no cierra. El pliegue nasolabial, el surco que va de la nariz a la comisura, se aplana.
+
+La lesión de neurona motora superior, por encima del núcleo del siete, como en un infarto cerebral. Solo se paraliza la parte de la cara por debajo del ojo. ¿Por qué? Porque la parte superior de la cara recibe inervación bilateral de los dos hemisferios. Aclaración: la traducción dice "hemisferios cerebelares", pero es un error; son los dos hemisferios cerebrales. Si se pierde un hemisferio, el otro sigue moviendo la frente.
+
+Consecuencia práctica, del libro. El paciente con un infarto cerebral rara vez necesita una blefarorrafia, la operación que cose los párpados para mantenerlos cerrados, porque sí puede cerrar el ojo. En cambio, el paciente con parálisis de Bell, que es una parálisis facial periférica espontánea de causa desconocida, sí puede necesitarla, porque no cierra el ojo. En casos severos el ojo se reseca, a menos que se suturen los párpados o se use medicación tópica.
+
+Pregunta. Un paciente no puede arrugar la frente del lado derecho ni cerrar el ojo derecho. ¿Es central o periférica?
+...
+Piensa.
+...
+Periférica, de neurona motora inferior, del lado derecho. Por ejemplo, Bell. Si la frente estuviera bien, sería central.
+
+Más sobre Bell. La lesión suele estar en algún punto del canal facial, que va del conducto auditivo interno al agujero estilomastoideo. Ahí se pueden afectar otras ramas del siete: la del músculo del estribo y las de las glándulas salivales y lagrimales. El músculo del estribo amortigua las ondas del sonido. Si no funciona, hay hiperacusia: los ruidos se oyen excesivamente fuertes. Usualmente la función regresa después de la parálisis de Bell. Pero luego puede aparecer el fenómeno de las lágrimas de cocodrilo: el paciente llora al comer en lugar de salivar, porque las fibras salivales que se regeneraron crecieron por el camino equivocado y llegaron a la glándula lagrimal.
+
+Séptima parte: los tractos largos del tallo. El libro dice que los más importantes clínicamente son cuatro: el corticoespinal, el lemnisco medio, el espinotalámico y el espinocerebeloso.
+
+Y uno más: el corticobulbar, que acompaña al corticoespinal y llega a los núcleos motores de los pares craneales. Su característica clave es que cada tracto corticobulbar se comunica con los dos lados, con la mayoría de los núcleos motores. Por eso una lesión unilateral no produce una disfunción masiva: si un tracto se daña, el otro conduce la función. Las excepciones importantes son el siete y el doce. Una lesión corticobulbar produce una parálisis facial baja contralateral y, en algunos pacientes, una debilidad contralateral de la lengua.
+
+¿Y si la lesión es bilateral? Se produce la parálisis pseudobulbar. El paciente tiene dificultad con la expresión facial, el movimiento de la lengua, la masticación, la deglución, el habla y hasta la respiración. Y puede tener episodios de risa o llanto inapropiados.
+
+El libro dice que, para fines prácticos, puedes asumir que las fibras corticobulbares cruzan al mismo nivel del tallo donde está su núcleo motor de destino.
+
+Octava parte: Mr. HAL en el lemnisco medio. La disposición del homúnculo, HAL, cabeza, brazo y pierna, se conoce mejor en el lemnisco medio que en otras vías. El autor te pide que imagines a Mr. HAL parado en el lemnisco medio del bulbo. Conforme sube hacia los centros del sueño, en los niveles cerebrales altos, Mr. HAL se va quedando dormido, y en el mesencéfalo ya está acostado. Y agrega: de la misma forma que tú te debes de estar durmiendo, así que damos por terminado este capítulo.
+
+Un dato relacionado: en el bulbo, el lemnisco medio y el espinotalámico están separados. En el mesencéfalo van juntos. Por eso una lesión del mesencéfalo puede quitar todas las modalidades sensitivas del lado contrario.
+
+Pregunta cuatro guion uno del libro. Un paciente tiene disminuida la propiocepción del brazo izquierdo, el dolor y la temperatura de la cara izquierda, y el dolor y la temperatura del cuerpo derecho por debajo de la cabeza. ¿Dónde está la lesión?
+...
+Piensa.
+...
+En el bulbo caudal, o la médula cervical alta, del lado izquierdo. El cuneiforme izquierdo todavía no cruzaba, el tracto espinal del cinco izquierdo da la cara del mismo lado, y el espinotalámico izquierdo lleva el dolor del lado derecho del cuerpo.
+
+Examen del capítulo cuatro. Ocho preguntas.
+
+Uno. ¿Qué par sale por detrás del tallo y cruza?
+...
+Piensa.
+...
+El cuatro.
+
+Dos. Completa: solitario es…
+...
+Piensa.
+...
+Sensitivo siete, nueve, diez. Y ambiguo es motor nueve, diez.
+
+Tres. ¿Por qué una lesión de neurona motora superior respeta la frente?
+...
+Piensa.
+...
+Porque la parte superior de la cara tiene inervación bilateral de los dos hemisferios cerebrales.
+
+Cuatro. ¿Qué nervio cierra el ojo y cuál lo abre?
+...
+Piensa.
+...
+El siete lo cierra, el gancho. El tres lo abre, los tres pilares.
+
+Cinco. ¿Alrededor de qué núcleo da la vuelta el facial?
+...
+Piensa.
+...
+El del sexto par. Era seis, no sexo.
+
+Seis. Opción múltiple. ¿Qué produce una lesión bilateral de los corticobulbares? A, parálisis de Bell. B, parálisis pseudobulbar. C, síndrome de Horner.
+...
+Piensa.
+...
+B, la parálisis pseudobulbar, con risa y llanto inapropiados.
+
+Siete. ¿Qué par controla solo la laringe?
+...
+Piensa.
+...
+El diez, el vago.
+
+Ocho. Después de una parálisis de Bell, el paciente llora al comer. ¿Cómo se llama?
+...
+Piensa.
+...
+Lágrimas de cocodrilo.
+
+Resumen auditivo del guion diez. El tallo indeciso inventó lo somático visceral: el cinco mastica, el siete mueve los labios, el nueve y el diez tragan. El trigémino tiene un núcleo motor redondo en el puente y un núcleo sensitivo largo hasta C2, con el dolor abajo; la tractotomía quita solo el dolor. Su territorio es una máscara facial. El facial fue buscando sexo y encontró al seis, al que rodea. Llora cuando está triste y escupe cuando tiene coraje. Siente el oído externo y saborea los dos tercios anteriores de la lengua. Solitario sensitivo siete, nueve, diez; ambiguo motor nueve, diez. Vértigo con disfagia y ronquera apunta al tallo. La laringe es solo del vago, el vagabundo, que llega hasta el ángulo esplénico. El siete es el gancho que cierra y el tres los pilares que abren. Facial periférico: toda la hemicara. Facial central: solo abajo, la frente se salva. Bell da hiperacusia y lágrimas de cocodrilo. El corticobulbar es bilateral, salvo la cara inferior y a veces la lengua; si se pierde de los dos lados, parálisis pseudobulbar. Mr. HAL está de pie en el bulbo y dormido en el mesencéfalo. Fin del guion diez.

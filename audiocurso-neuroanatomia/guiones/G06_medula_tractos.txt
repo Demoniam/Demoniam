@@ -1,0 +1,93 @@
+Audiocurso de Neuroanatomía. Guion seis. La médula espinal: tractos y puntos de cruce. Capítulo tres, páginas quince a dieciocho.
+
+Objetivos. Vas a saber dónde cruza cada sistema sensitivo, qué pasa cuando se lesiona, qué llevan el fascículo grácil y el cuneiforme, y por qué el cerebelo trabaja del mismo lado.
+
+Empecemos con un corte transversal de la médula. Imagina que rebanas la médula como un pepino y miras la rodaja. En el centro hay una mancha gris con forma de mariposa o de letra H: es la sustancia gris, donde están los cuerpos de las neuronas y las sinapsis. Alrededor hay un anillo blanco: la sustancia blanca, hecha de tractos, que son haces de fibras que suben y bajan.
+
+Los tractos que suben, ascendentes, llevan información sensitiva al cerebro. Los que bajan, descendentes, llevan información motora desde el cerebro. Aclaración: la traducción dice dos veces "ascendentes"; la segunda debería decir descendentes.
+
+El libro dice algo que te ahorra mucho trabajo: el número de sinapsis de los tractos es clínicamente poco importante. Lo vital es recordar dos cosas. Primero, dónde cruzan los tractos al otro lado. Segundo, dónde están en el corte transversal.
+
+Una regla general del libro: las fibras sensitivas tienden a hacer sinapsis antes de cruzar al otro lado. Sinapsis primero, cruce después.
+
+Ahora los tres sistemas sensitivos. El libro dice que hay tres sistemas importantes que entran a la médula. Uno: dolor y temperatura. Dos: propiocepción y estereognosia. Tres: sensibilidad superficial, es decir, el tacto ligero.
+
+Sistema uno: dolor y temperatura. La vía se llama tracto espinotalámico. El libro dice que entra a la médula y cruza al lado opuesto casi inmediatamente. En realidad lo hace en uno o dos segmentos. Luego sube por el lado contrario hasta el tálamo, y de ahí va a la corteza cerebral.
+
+Consecuencia clínica: una lesión del tracto espinotalámico produce pérdida de la sensibilidad al dolor y a la temperatura del lado contrario, por debajo del nivel de la lesión.
+
+Imagina a alguien que entra por la puerta de una casa y cruza la calle de inmediato. Si después destruyes esa banqueta, lo que pierdes es la gente que vino del otro lado.
+
+Pregunta del libro, tres punto uno. Una hemisección de la médula a nivel de D1 produce pérdida contralateral de dolor y temperatura desde D3 hacia abajo, no desde D1. ¿Por qué?
+...
+Piensa.
+...
+Porque las fibras del dolor no cruzan exactamente al entrar. Muchas suben uno o dos segmentos antes de cruzar. Las fibras que entraron en D1 y D2 todavía no habían cruzado a la altura de la lesión.
+
+Y otro dato del libro: en el espinotalámico, las fibras de las piernas están por fuera, laterales, respecto a las de los brazos. Por eso un tumor que presiona la médula desde afuera afecta primero las piernas. La pérdida del dolor empieza muchos segmentos por debajo de la lesión, y el nivel va subiendo conforme el tumor crece.
+
+Sistema dos: propiocepción, estereognosia y vibración. Recuerda las definiciones del glosario. Propiocepción es sentir la posición y el movimiento de tus extremidades con los ojos cerrados. Estereognosia es reconocer un objeto por su forma y consistencia con los ojos cerrados, como identificar una llave dentro del bolsillo.
+
+Esta vía, dice el libro, se queda del mismo lado de la médula por donde entra y cruza al otro lado hasta la unión de la médula espinal con el tallo cerebral. Antes de cruzar hace sinapsis en dos núcleos: el núcleo grácil y el núcleo cuneiforme. En la médula, los haces que llegan a esos núcleos se llaman fascículo grácil y fascículo cuneiforme. Los dos juntos forman las columnas posteriores.
+
+Ahora el truco del autor. El fascículo grácil es elegante, gracioso, como las piernas de una bailarina. Por eso lleva la información de la parte inferior del cuerpo: las piernas. El fascículo cuneiforme es astuto. En inglés, cuneatus suena parecido a cunning, que significa astuto. Y se sitúa al lado del cerebro, o sea, más arriba. Lleva la información de la parte superior del cuerpo: los brazos.
+
+Visualiza una bailarina, la grácil, que mueve las piernas en la parte de abajo, y a un señor astuto, el cuneiforme, que tiene los brazos cruzados y está arriba, cerca de la cabeza.
+
+Dato externo para ubicarlos en el corte: el grácil está en el centro, medial, y el cuneiforme, lateral. El cuneiforme solo existe por arriba de la mitad del tórax.
+
+Consecuencia clínica: una lesión de las columnas posteriores produce pérdida de la propiocepción y la estereognosia del mismo lado, por debajo de la lesión. Del mismo lado, porque todavía no ha cruzado.
+
+Pregunta. ¿El fascículo grácil lleva información de los brazos o de las piernas?
+...
+Piensa.
+...
+De las piernas. La bailarina.
+
+Sistema tres: el tacto superficial. El libro dice que combina las características de los otros dos. Una parte de las fibras no cruza hasta el tallo y otra parte cruza en niveles bajos. Por eso el tacto superficial se respeta en las lesiones de un solo lado de la médula: tiene rutas alternas.
+
+Todas las vías sensitivas conscientes terminan cruzando y llegando al tálamo, y de ahí a la corteza sensitiva. Por eso, una lesión de la corteza sensitiva produce pérdida de todas las modalidades del lado contrario.
+
+Tercera parte: la propiocepción inconsciente y el cerebelo. El libro dice que la propiocepción tiene un componente consciente y otro inconsciente. El consciente, que ya vimos, va al tálamo y a la corteza y te permite describir en qué posición está tu pie. El inconsciente va al cerebelo, por el tracto espinocerebeloso. El libro llama al cerebelo un órgano inconsciente: gracias a él puedes caminar y hacer actividades complicadas sin pensar qué articulación flexionas o extiendes.
+
+Y ahora una regla de oro. A diferencia de las demás vías sensitivas, el espinocerebeloso se queda del mismo lado. En general, cada lado del cerebelo está conectado con el mismo lado del cuerpo. Por eso las lesiones cerebelosas producen problemas del mismo lado de la lesión, y las lesiones del cerebro producen problemas del lado contrario.
+
+Repite: el cerebelo, mismo lado. El cerebro, lado contrario.
+
+Pregunta. Un paciente tiene un tumor en el hemisferio cerebeloso derecho. ¿De qué lado tendrá ataxia?
+...
+Piensa.
+...
+Del lado derecho. El cerebelo trabaja del mismo lado.
+
+Los pedúnculos cerebelosos. El libro dice que hay tres conexiones principales entre el cerebelo y el tallo: los pedúnculos cerebelosos superior, medio e inferior. Se comunican, respectivamente, con el mesencéfalo, el puente y el bulbo. Truco mío: el mismo orden de arriba abajo. Superior con mesencéfalo, medio con puente, inferior con bulbo. El espinocerebeloso entra al cerebelo por los pedúnculos superior e inferior.
+
+Cuarta parte: el apéndice del libro. El tacto, la propiocepción, la estereognosia y la vibración parecen viajar también por una vía llamada tracto espinocervicotalámico. El libro sugiere imaginar que las columnas dorsales se extienden hacia los lados para incluir este tracto. Es de prioridad secundaria: basta con saber que existe.
+
+Ejercicio de recuperación. Cuatro preguntas.
+
+Uno. ¿Dónde cruza la vía del dolor y la temperatura?
+...
+Piensa.
+...
+Casi inmediatamente al entrar a la médula, en uno o dos segmentos.
+
+Dos. ¿Dónde cruzan las columnas posteriores?
+...
+Piensa.
+...
+En la unión de la médula espinal con el tallo cerebral, después de hacer sinapsis en los núcleos grácil y cuneiforme.
+
+Tres. Una lesión de la columna posterior izquierda a nivel torácico. ¿Qué se pierde y de qué lado?
+...
+Piensa.
+...
+La propiocepción, la estereognosia y la vibración del lado izquierdo, por debajo de la lesión.
+
+Cuatro. Opción múltiple. ¿Qué modalidad se suele respetar en una lesión unilateral de la médula? A, dolor. B, propiocepción. C, tacto superficial.
+...
+Piensa.
+...
+C, el tacto superficial, porque tiene rutas alternas.
+
+Resumen auditivo del guion seis. Gris al centro, blanco por fuera. Lo que importa es dónde cruza cada vía. Las fibras sensitivas hacen sinapsis antes de cruzar. Dolor y temperatura van por el espinotalámico, cruzan casi enseguida, en uno o dos segmentos, y su pérdida es contralateral. Propiocepción, estereognosia y vibración suben del mismo lado por las columnas posteriores, hacen sinapsis en el grácil y el cuneiforme y cruzan en la unión con el tallo, así que su pérdida es ipsilateral. El grácil es la bailarina de las piernas; el cuneiforme es el astuto de arriba, de los brazos. El tacto superficial casi siempre se salva. El espinocerebeloso no cruza: el cerebelo trabaja del mismo lado y el cerebro, del contrario. Pedúnculos superior, medio e inferior, para mesencéfalo, puente y bulbo. Fin del guion seis.
