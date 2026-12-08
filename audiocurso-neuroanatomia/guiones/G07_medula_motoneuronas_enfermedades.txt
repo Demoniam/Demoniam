@@ -1,0 +1,167 @@
+Audiocurso de Neuroanatomía. Guion siete. Neurona motora superior e inferior, enfermedades medulares clásicas y examen del capítulo tres. Páginas dieciocho a veintidós.
+
+Objetivos. Vas a distinguir una lesión de neurona motora superior de una de neurona motora inferior. Vas a reconocer las seis enfermedades medulares del libro, el síndrome de Brown-Séquard y cómo localizar una lesión según el tipo de pérdida sensitiva.
+
+Primera parte. La vía motora. El libro dice que el tracto motor, el corticoespinal, es relativamente simple. Baja desde el área motora del cerebro, atraviesa el tallo cerebral y cruza al otro lado a la altura de la unión entre el tallo y la médula espinal, aproximadamente al mismo nivel que el lemnisco. Luego baja por la médula y hace sinapsis en el asta anterior, que es la sustancia gris motora, justo antes de salir.
+
+Esa sinapsis es la frontera. Las neuronas que están por encima, las que conectan la corteza con el asta anterior, son las neuronas motoras superiores. Las que están por debajo, las del asta anterior y el nervio periférico, son las neuronas motoras inferiores.
+
+Las dos lesiones producen parálisis, pero muy distintas. Esta tabla es de prioridad máxima. Te la digo en cinco puntos.
+
+Uno. Neurona motora superior: parálisis espástica, rígida. Neurona motora inferior: parálisis flácida, con hipotonía.
+
+Dos. Superior: no hay atrofia muscular significativa. Inferior: hay atrofia significativa.
+
+Tres. Superior: no hay fasciculaciones ni fibrilaciones. Inferior: hay fasciculaciones y fibrilaciones.
+
+Cuatro. Superior: hiperreflexia, reflejos aumentados. Inferior: hiporreflexia, reflejos disminuidos.
+
+Cinco. Superior: el reflejo de Babinski puede estar presente. Inferior: el Babinski está ausente.
+
+Truco mío: arriba, duro. Abajo, blando. La neurona de arriba lesionada deja un músculo duro, espástico, con reflejos exagerados y Babinski. La neurona de abajo lesionada deja un músculo blando, flácido y flaco, atrofiado, que tiembla con fasciculaciones, y con reflejos apagados.
+
+Recuerda el Babinski, del glosario: al acariciar la planta del pie, el dedo gordo se va hacia arriba y los demás se abren en abanico. Significa una lesión de neurona motora superior.
+
+Pregunta. Un paciente tiene debilidad, atrofia, fasciculaciones y reflejos disminuidos. ¿Superior o inferior?
+...
+Piensa.
+...
+Neurona motora inferior.
+
+Pregunta. ¿Y si tiene espasticidad, hiperreflexia y Babinski?
+...
+Piensa.
+...
+Neurona motora superior.
+
+Las posturas. El libro dice que en el típico infarto hemisférico por oclusión de la carótida, el paciente desarrolla decorticación postural: flexión de la muñeca y del codo, y extensión de la rodilla y del tobillo. En un infarto del mesencéfalo la postura es parecida, pero el codo está extendido: es la descerebración postural. El mecanismo parece involucrar otros tractos motores, los extrapiramidales, fuera del sistema corticoespinal, que es el piramidal.
+
+Truco externo, clásico en inglés: en la de-COR-ticación los brazos se doblan hacia el corazón, cor. En la descerebración, los brazos están estirados.
+
+Y otro dato del libro: las lesiones puras del corticoespinal producen sobre todo dificultad en la destreza de los movimientos finos de la parte distal de las extremidades, como los dedos.
+
+Segunda parte. Las seis enfermedades clásicas. El libro dice que, por razones desconocidas, ciertas enfermedades atacan zonas específicas de la médula. Te las cuento con la zona y la clínica.
+
+Primera: la esclerosis lateral amiotrófica, también llamada enfermedad de Lou Gehrig. Ataca dos zonas: el asta anterior, lo que produce signos de neurona motora inferior, y los tractos corticoespinales, lo que produce signos de neurona motora superior. Por eso es una mezcla: debilidad, atrofia, fibrilaciones y fasciculaciones, combinadas con hiperreflexia. Lo inferior y lo superior al mismo tiempo. Si ves fasciculaciones con hiperreflexia, piensa en ELA.
+
+Segunda: la sífilis terciaria, o tabes dorsal. Ataca las columnas posteriores de sustancia blanca, y puede extenderse a las raíces posteriores y al ganglio de la raíz. Produce pérdida de la propiocepción y dolor, por la irritación de la raíz posterior, sobre todo en las extremidades inferiores. Aclaración: en las respuestas del final del libro, en la página sesenta y seis, la traducción dice "extremidades superiores". Es una contradicción. Lo correcto, y lo que dice el texto principal, es que afecta las inferiores.
+
+Tercera: la anemia perniciosa. Ataca las columnas posteriores y los tractos corticoespinales. Produce pérdida propioceptiva y debilidad de neurona motora superior. El libro agrega, en la página sesenta y seis, que comúnmente empieza con adormecimiento y punzadas en la parte distal de las extremidades, por afectación periférica.
+
+Cuarta: la polio. Ataca las células del asta anterior. Produce neurona motora inferior pura: debilidad, atrofia, fasciculaciones, fibrilaciones e hiporreflexia.
+
+Quinta: el síndrome de Guillain-Barré. Ataca los nervios periféricos. Produce pérdida de sensibilidad y signos de neurona motora inferior. Según el libro, comúnmente asciende desde las extremidades inferiores.
+
+Sexta: la siringomielia. Es una enfermedad del centro de la médula, una cavidad central. Afecta las fibras que cruzan por el centro llevando el dolor y la temperatura. Por eso produce pérdida bilateral de dolor y temperatura en una franja, solo en los segmentos afectados. Si crece, puede tomar las astas anteriores y producir atrofia. Es típica de los niveles cervicales, a menudo con atrofia de los músculos pequeños de la mano.
+
+Truco mío para el dibujo de las seis. Asta anterior sola: polio. Asta anterior más corticoespinal: ELA. Columnas posteriores solas: tabes. Columnas posteriores más corticoespinal: anemia perniciosa. Centro: siringomielia. Nervios periféricos: Guillain-Barré.
+
+Pregunta. Una paciente tiene pérdida de la posición del dedo del pie y signos de neurona motora superior. ¿Qué enfermedad sospechas?
+...
+Piensa.
+...
+Anemia perniciosa: columnas posteriores más corticoespinales.
+
+Tercera parte. Las preguntas de localización del libro.
+
+Pregunta tres punto tres. Un paciente tiene parálisis bilateral, fasciculaciones y atrofia a nivel de C8 y D1, con pérdida bilateral del dolor y la temperatura en D1 y D2. ¿Dónde está la lesión?
+...
+Piensa.
+...
+Siringomielia. La cavidad central tomó las fibras que cruzan, así que el dolor y la temperatura se pierden en los dos lados, y además tomó las astas motoras.
+
+Pregunta tres punto dos. Si se infarta la arteria espinal anterior, que irriga los dos tercios anteriores de la médula, ¿qué modalidades se conservan?
+...
+Piensa.
+...
+La propiocepción, la estereognosia y el tacto superficial, que van por las columnas posteriores, irrigadas por las espinales posteriores. Aclaración: se pierden la fuerza y el dolor y la temperatura.
+
+Pregunta tres punto cuatro. Cortar el espinotalámico, una tractotomía para aliviar el dolor, a menudo solo funciona un tiempo. ¿Por qué? El libro responde: posiblemente otros tractos entran en acción, y además los axones cortados en el sistema nervioso central del humano se regeneran pobremente.
+
+Pregunta tres punto cinco. Te doy cuatro patrones; tú dices el nivel.
+
+A. Pérdida de sensibilidad en un solo dermatoma, de un lado.
+...
+Piensa.
+...
+Nervio periférico, o su punto de entrada a la médula: la raíz. Es poco probable que una lesión de los tractos o de la corteza afecte un solo dermatoma.
+
+B. Pérdida bilateral en las manos y los pies, en guante y calcetín.
+...
+Piensa.
+...
+Neuropatía periférica, comúnmente metabólica, como la diabetes o el alcoholismo.
+
+C. Pérdida de todas las modalidades sensitivas en una extremidad completa, de un lado.
+...
+Piensa.
+...
+Una lesión por encima de la médula: en el tallo contralateral, el tálamo o más arriba. En la médula, algunas vías ya cruzaron y otras no, así que no se pierden todas juntas.
+
+D. Pérdida del dolor y la temperatura del lado izquierdo por debajo del cuello, con parálisis y pérdida de la propiocepción del lado derecho por debajo del cuello.
+...
+Piensa.
+...
+Hemisección de la médula cervical derecha: el síndrome de Brown-Séquard.
+
+Entiende el Brown-Séquard, que es pregunta segura. Cortas la mitad derecha de la médula. Del lado derecho se pierden el corticoespinal, que ya había cruzado arriba y baja de ese lado, y la columna posterior, que todavía no cruza. Entonces, del mismo lado: parálisis y pérdida de la posición. Del lado contrario se pierde el dolor y la temperatura, porque esas fibras cruzaron abajo y suben por el lado derecho. Lado de la lesión: no se mueve y no sabe dónde está su pierna. Lado contrario: no siente dolor ni temperatura.
+
+Pregunta tres punto seis. Un tumor produce pérdida del dolor y la temperatura en la pierna izquierda y una parálisis espástica del lado derecho. ¿Dónde está?
+...
+Piensa.
+...
+En la zona anterolateral derecha de la médula. Primero comprimió el espinotalámico derecho, que lleva el dolor de la pierna izquierda y tiene las fibras de las piernas por fuera, y después creció y tomó el corticoespinal derecho.
+
+Cuarta parte. El autónomo en la médula, breve. Las fibras somáticas motoras inervan el músculo esquelético. Lo visceral es el músculo cardíaco, el músculo liso y las glándulas. El núcleo motor visceral, el autónomo, está entre las áreas somatosensitiva y motora de la sustancia gris. Las fibras simpáticas hacen sinapsis cerca de la médula; las parasimpáticas, en el órgano o muy cerca de él.
+
+Examen de repaso del capítulo tres. Ocho preguntas.
+
+Uno. ¿Dónde cruza el corticoespinal?
+...
+Piensa.
+...
+En la unión del tallo cerebral con la médula espinal.
+
+Dos. ¿Fasciculaciones y atrofia indican neurona superior o inferior?
+...
+Piensa.
+...
+Inferior.
+
+Tres. ¿Qué enfermedad combina signos de neurona superior e inferior?
+...
+Piensa.
+...
+La esclerosis lateral amiotrófica.
+
+Cuatro. ¿Qué enfermedad ataca las columnas posteriores y da dolor radicular en las piernas?
+...
+Piensa.
+...
+Tabes dorsal, sífilis terciaria.
+
+Cinco. Pérdida bilateral del dolor y la temperatura en una franja cervical, con atrofia de la mano.
+...
+Piensa.
+...
+Siringomielia.
+
+Seis. Opción múltiple. En una hemisección izquierda de la médula torácica, el dolor se pierde en: A, la pierna izquierda. B, la pierna derecha. C, las dos piernas.
+...
+Piensa.
+...
+B, la pierna derecha.
+
+Siete. ¿Qué arteria irriga los dos tercios anteriores de la médula?
+...
+Piensa.
+...
+La espinal anterior.
+
+Ocho. Postura con codo extendido tras un infarto. ¿Dónde está la lesión?
+...
+Piensa.
+...
+En el mesencéfalo: descerebración.
+
+Resumen auditivo del guion siete. El corticoespinal cruza en la unión del tallo con la médula y hace sinapsis en el asta anterior. Por encima es neurona superior: espástica, hiperreflexia, Babinski, sin atrofia. Por debajo es neurona inferior: flácida, atrofia, fasciculaciones, fibrilaciones e hiporreflexia. Decorticación: codo flexionado, hacia el corazón. Descerebración: codo extendido, mesencéfalo. Asta anterior sola: polio. Asta más corticoespinal: ELA. Posteriores: tabes. Posteriores más corticoespinal: anemia perniciosa. Centro: siringomielia, dolor bilateral en franja. Nervios: Guillain-Barré. Brown-Séquard: del mismo lado no se mueve y no siente la posición; del otro lado no siente el dolor. Un solo dermatoma es un nervio o una raíz. Guante y calcetín es neuropatía. Todo un miembro con todas las modalidades está por encima de la médula. Fin del guion siete.
